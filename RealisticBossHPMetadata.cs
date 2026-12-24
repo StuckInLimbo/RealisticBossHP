@@ -1,6 +1,6 @@
 using SPTarkov.Server.Core.Models.Spt.Mod;
 
-namespace DrakiaXYZ.LiveFleaPrices;
+namespace RealisticBossHP;
 
 public record ModMetadata : AbstractModMetadata
 {
