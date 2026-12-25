@@ -19,6 +19,7 @@ public class RealisticBossHP(ISptLogger<RealisticBossHP> logger, DatabaseService
 		"bossboar",
 		"bossboarsniper",
 		"bossbully",
+		"bossbullyblackdiv", // Black Division squad lead
 		"bossgluhar",
 		"bosskilla",
 		"bosskillaagro",
@@ -27,9 +28,12 @@ public class RealisticBossHP(ISptLogger<RealisticBossHP> logger, DatabaseService
 		"bosskolontay",
 		"bosspartisan",
 		"bosssanitar",
+		"bossscourgeeventlab", // Scourge
 		"bosstagilla",
 		"bosstagillaagro", // Shadow of Tagilla
 		"infectedtagilla", // Infected Tagilla (?)
+		"bosswedge",
+		"bosswedgelab",
 		"bosszryachiy",
 		"followerbigpipe", 
 		"followerbirdeye",
@@ -41,11 +45,14 @@ public class RealisticBossHP(ISptLogger<RealisticBossHP> logger, DatabaseService
 
 	private readonly string[] RaiderIDs =
 	{
+		"blackdivision",
 		"exusec",
+		"exusecfree",
 		"followerboar",
 		"followerboarclose1",
 		"followerboarclose2",
 		"followerbully",
+		"followerbullyblackdiv",
 		"followergluharassault",
 		"followergluharscout",
 		"followergluharsecurity",
@@ -53,7 +60,11 @@ public class RealisticBossHP(ISptLogger<RealisticBossHP> logger, DatabaseService
 		"followerkolontayassault",
 		"followerkolontaysecurity",
 		"followersanitar",
+		"followerscourgeeventlab",
+		"followerwedgelab",
 		"followerzryachiy",
+		"pmcbot",
+		"pmcbotblackdiv",
 		"sectantwarrior",
 		"tagillahelperagro",
 	};
